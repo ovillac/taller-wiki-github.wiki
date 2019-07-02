@@ -1,4 +1,5 @@
-### 1.- Se requiere tener instalado el navegador de internet Chrome<br><br>
+### OBTENCIÓN DEL REPORTE<br><br>
+Requerimientos: instalar el navegador de internet Chrome.<br>
 2.- Iniciar la aplicación Intranet<br>
 3.- Seleccionar la opción de Control de acceso.<br>
 4.- Seleccionar la opción de movimientos de acceso.<br>
@@ -11,7 +12,7 @@
 nota: Estos pasos generarán del reporte en archivo csv. <br>
 11.- Descargar archivo.<br><br>
 
-### Abrir desde Excel archivo csv con checadas de acceso<br><br>
+### ABRIR ARCHIVO CSV DESDE EXCEL<br><br>
 1.- Para abrirlo en excel, acceder a excel.<br>
 2.- ir a opción de datos.<br>
 3.- opción desde Texto/csv.<br>
