@@ -1,5 +1,5 @@
-### 1.- Se requiere tener instalado el navegador de internet Chrome
-2.- Iniciar la aplicación Intranet
+### 1.- Se requiere tener instalado el navegador de internet Chrome<br><br>
+2.- Iniciar la aplicación Intranet<br>
 3.- Seleccionar la opción de Control de acceso
 4.- Seleccionar la opción de movimientos de acceso
 5.- Luego clik en botón "Busqueda Avanzada"
