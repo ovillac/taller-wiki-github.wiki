@@ -8,7 +8,7 @@
 8.- Seleccionar rango de fechas a revisar.<br>
 9.- Al final click en botón "Busqueda Avanzada".<br>
 10.- una vez obtenido el reporte, usar opción de importar a csv.<br>
-Estos pasos generarán del reporte en archivo csv. <br>
+nota: Estos pasos generarán del reporte en archivo csv. <br>
 11.- Descargar archivo.<br><br>
 
 ### Abrir desde Excel archivo csv con checadas de acceso<br><br>
